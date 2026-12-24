@@ -66,6 +66,12 @@ Last updated: 15 October 2026
 - [x] To hide a review: Supabase -> Table Editor -> reviews -> set is_visible to false (the rating updates automatically)
 - [ ] Email pros when they get a new review (needs the hello@ email set up and verified in Resend first)
 
+## App
+
+- [x] "Add to home screen" app: app icons, app name and colours, and a banner on phones showing how to install it (iPhone steps, or one tap on Android). Hidden inside Instagram/TikTok's built-in browsers, and for 30 days after someone closes it
+- [x] Header has a Browse link, and pro profiles have "← All pros", since the installed app has no back button
+- [ ] App Store and Google Play versions once there are 50 pros (needs push notifications so Apple accepts it; Apple developer account about £79 a year, Google Play about £20 once)
+
 ## Phase 4: Get the first 50 pros (business plan Goal 2)
 
 - [ ] Send the beauty professional survey and follow up with interested pros

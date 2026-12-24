@@ -1,5 +1,6 @@
 import Link from "next/link";
 import FeaturedPros from "./FeaturedPros";
+import FoundingSpots from "./FoundingSpots";
 import { CATEGORIES, OTHER } from "@/lib/categories";
 
 const steps = [
@@ -127,6 +128,7 @@ export function PlansSection() {
               Set up a profile, show off your work, link your booking page and collect reviews. Mainstream booking apps
               weren&apos;t built with you in mind. This one is.
             </p>
+            <FoundingSpots />
             <Link
               href="/signup"
               className="inline-block mt-8 bg-white text-[#3D2F2A] px-7 py-3.5 rounded-full font-semibold text-sm hover:bg-white/90 transition"
@@ -142,7 +144,7 @@ export function PlansSection() {
               </div>
               <ul className="mt-4 space-y-2 text-sm text-white/85">
                 <li>✦&nbsp;&nbsp;Professional profile and Pro Highlights</li>
-                                <li>✦&nbsp;&nbsp;Link to your Acuity, Fresha or Booksy page</li>
+                <li>✦&nbsp;&nbsp;Link to your Acuity, Fresha or Booksy page</li>
                 <li>✦&nbsp;&nbsp;Client reviews</li>
               </ul>
             </div>

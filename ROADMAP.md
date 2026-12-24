@@ -74,8 +74,9 @@ Last updated: 15 October 2026
 
 ## Phase 4: Get the first 50 pros (business plan Goal 2)
 
+- [x] Founding pro badge: the first 50 pros are numbered automatically and get a permanent ✦ Founding pro badge on their profile and Browse pros card; the homepage shows how many founding spots are left (`supabase/2026-12-24-founding-pros.sql`)
 - [ ] Send the beauty professional survey and follow up with interested pros
-- [ ] Decide the founding pro perk (for example, Pro free for the first few months)
+- [ ] Decide any extra founding pro perk on top of the badge (for example, Pro free for the first few months)
 - [ ] Personally help the first 5–10 pros set up great profiles
 - [ ] Collect feedback on usability, features and design, and adjust
 - [ ] Reach 50 pros with complete profiles

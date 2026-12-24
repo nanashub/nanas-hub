@@ -6,6 +6,7 @@ import { supabase } from "@/lib/supabase/client";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import ProfileReviews from "@/components/reviews/ProfileReviews";
+import FoundingBadge from "@/components/FoundingBadge";
 import { OTHER, categoryLabel, categoryTags, formatDuration, formatPrice, isCategory, styleLabel } from "@/lib/categories";
 
 type Service = {
@@ -39,6 +40,7 @@ type ProfileWithPro = {
   total_reviews: number;
   categories: string[];
   other_category: string | null;
+  founding_number: number | null;
 };
 
 export default function PublicProProfile({ params }: { params: Promise<{ id: string }> }) {
@@ -85,6 +87,7 @@ export default function PublicProProfile({ params }: { params: Promise<{ id: str
           ...(serviceRows || []).map((sv) => sv.category as string),
         ])).filter(isCategory),
         other_category: p.other_category || null,
+        founding_number: p.founding_number ?? null,
       });
       setLoading(false);
     }
@@ -114,6 +117,7 @@ export default function PublicProProfile({ params }: { params: Promise<{ id: str
             <div className="flex flex-col md:flex-row md:items-end gap-6">
               <div className="w-28 h-28 md:w-32 md:h-32 rounded-full bg-gradient-to-br from-[#DDB4B0] to-[#B8746E] border-4 border-white shadow-lg flex items-center justify-center text-white font-serif text-4xl font-semibold">{initials || "?"}</div>
               <div className="flex-1">
+                {profile.founding_number && <div className="mb-2"><FoundingBadge number={profile.founding_number} size="md" /></div>}
                 <h1 className="font-serif text-4xl md:text-5xl font-semibold text-[#2A2521] mb-1">{displayName}</h1>
                 {profile.instagram_handle && <p className="text-[#6B5F58] text-sm">@{profile.instagram_handle}</p>}
                 {profile.location_city && <p className="text-[#3D2F2A] mt-2">{profile.location_city}</p>}

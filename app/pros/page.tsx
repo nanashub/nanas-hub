@@ -5,6 +5,7 @@ import Link from "next/link";
 import { supabase } from "@/lib/supabase/client";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import FoundingBadge from "@/components/FoundingBadge";
 import { CATEGORIES, categoryLabel, categoryTags, formatPrice, getCategory, isCategory, isStyle, styleLabel } from "@/lib/categories";
 
 type ProListing = {
@@ -17,6 +18,7 @@ type ProListing = {
   location_type: string;
   average_rating: number;
   total_reviews: number;
+  founding_number: number | null;
   categories: string[];
   other_category: string | null;
   styles: string[];
@@ -80,6 +82,7 @@ export default function SearchPage() {
           location_type: p.location_type || "mobile",
           average_rating: p.average_rating || 0,
           total_reviews: p.total_reviews || 0,
+          founding_number: p.founding_number ?? null,
           categories: Array.from(new Set([
             ...((p.service_categories || []) as string[]),
             ...(services || []).filter((sv) => sv.professional_id === p.user_id).map((sv) => sv.category as string),
@@ -175,6 +178,7 @@ export default function SearchPage() {
                           {initials || "?"}
                         </div>
                         <div className="flex-1 min-w-0">
+                          {pro.founding_number && <div className="mb-1"><FoundingBadge number={pro.founding_number} /></div>}
                           <h3 className="font-serif text-lg font-semibold text-[#2A2521] truncate">{displayName}</h3>
                           <p className="text-xs text-[#6B5F58] mb-2">
                             {pro.location_city || "Location not set"}

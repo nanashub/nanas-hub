@@ -13,6 +13,8 @@
   --ink: #2A2521;
   --soft: #6B5F58;
   --gold: #B8956A;
+  --font-inter: "Inter";
+  --font-cormorant: "Cormorant Garamond";
 }
 
 @theme inline {

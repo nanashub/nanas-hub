@@ -33,7 +33,7 @@ export default function Header() {
           className="shrink-0 font-serif text-[21px] min-[360px]:text-[24px] sm:text-[28px] font-semibold leading-none tracking-[-0.01em] text-[#2A2521] hover:opacity-80 transition"
           aria-label="Nana's Hub home"
         >
-          Nana<span className="text-[#B8746E]">&rsquo;</span>s Hub
+          <span className="text-[#B8746E]">Nana&rsquo;s</span> Hub
         </Link>
         {loaded && (
           <nav className="flex items-center gap-2 min-[360px]:gap-3 sm:gap-4 whitespace-nowrap">
